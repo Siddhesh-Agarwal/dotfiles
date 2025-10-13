@@ -1,8 +1,12 @@
-# Tools to install
+# Things to install
 
-```sh
-sudo apt-get install jq eza neofetch bat ripgrep btop
-pip install thefuck
-curl -LsSf https://astral.sh/uv/install.sh | sh
-uv tool install --python 3.12 posting
-```
+- raycast
+- Oh-my-posh
+- msys2, Cygwin
+- Python - UV/Ruff 
+- fnm/nvm - pnpm (for node)
+- fvm - (for flutter)
+- go
+- rustc
+- git, tig, delta, bat, ripgrep, fzf, zoxide
+- zed
