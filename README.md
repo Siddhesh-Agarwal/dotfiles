@@ -1,17 +1,46 @@
 # Things to install
 
-## General
-- raycast
-- Oh-my-posh
-- Python - UV/Ruff 
-- fnm/nvm - pnpm (for node)
-- fvm - (for flutter)
-- go
-- rustc
-- git, tig, delta, bat, ripgrep, fzf, zoxide
-- zed
-- ffmpeg
+## Apps
+- [raycast](https://www.raycast.com/)
+- [zed](https://zed.dev/)
+
+## CLI Tools
+- [bat](https://github.com/sharkdp/bat)
+- [delta](https://github.com/dandavison/delta/)
+- [envctl](https://github.com/Siddhesh-Agarwal/envctl)
+- [ffmpeg](https://github.com/FFmpeg/FFmpeg)
+- [fzf](https://github.com/junegunn/fzf)
+- [git](https://git-scm.com/)
+- [oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh)
+- [ripgrep](https://github.com/BurntSushi/ripgrep/)
+- [tig](https://github.com/jonas/tig/)
+- [zoxide](https://github.com/ajeetdsouza/zoxide)
 
 ## Windows
-- Mysys2
-- Cygwin
+- [msys2](https://www.msys2.org/)
+- [cygwin](https://cygwin.com/)
+
+## Programming Languages
+
+### Python
+
+- [uv](https://docs.astral.sh/uv/)
+- [ruff](https://docs.astral.sh/ruff/)
+
+### JavaScript
+
+- [Fast Node Manager](https://github.com/Schniz/fnm)
+- [Node Version Manager](https://github.com/nvm-sh/nvm)
+- [pnpm](https://pnpm.io/)
+
+### Golang
+
+- [go](https://go.dev/)
+
+### Rust
+
+- [rustc](https://rust-lang.org/)
+
+### Dart/Flutter
+
+- [fvm](https://fvm.app/)
