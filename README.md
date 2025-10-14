@@ -6,19 +6,18 @@
 
 ## CLI Tools
 - [bat](https://github.com/sharkdp/bat)
+- [cygwin](https://cygwin.com/) (for windows)
 - [delta](https://github.com/dandavison/delta/)
 - [envctl](https://github.com/Siddhesh-Agarwal/envctl)
 - [ffmpeg](https://github.com/FFmpeg/FFmpeg)
 - [fzf](https://github.com/junegunn/fzf)
 - [git](https://git-scm.com/)
-- [oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh)
+- [msys2](https://www.msys2.org/)
+- [oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh) (for windows)
+- [powerlevel10k](https://github.com/romkatv/powerlevel10k) (for linux)
 - [ripgrep](https://github.com/BurntSushi/ripgrep/)
 - [tig](https://github.com/jonas/tig/)
 - [zoxide](https://github.com/ajeetdsouza/zoxide)
-
-## Windows
-- [msys2](https://www.msys2.org/)
-- [cygwin](https://cygwin.com/)
 
 ## Programming Languages
 
