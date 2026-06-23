@@ -1,0 +1,5 @@
+export PATH="/home/siddheshagarwal/bin:$PATH"
+export PATH="/home/siddheshagarwal/.local/bin:$PATH"
+export PATH="$PATH:/home/siddheshagarwal/.duckdb/cli/1.4.4/"
+export PATH="$PATH:/home/siddheshagarwal/.opencode/bin/"
+export PATH="$PATH:/home/siddheshagarwal/go/bin/"
